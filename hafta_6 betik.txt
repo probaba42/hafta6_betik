@@ -1,0 +1,28 @@
+class hesap:
+    def __init__(self,say1,say2):
+        self.say1=say1
+        self.say2=say2
+        self.memory=[]
+    def topla(self):
+        sonuc=self.say1+self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+
+    def carp(self):
+        sonuc=self.say1*self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+
+
+class carpim:
+    def __init__(self,sayi1):
+        self.sayi1=sayi1
+        self.memo=[]
+    def tablo(self):
+        a=10
+        for i in range(10):
+            print(f"{self.sayi1} x {a}={self.sayi1*a}")
+            a=a-1
+
+Yankı
+  Uslu
